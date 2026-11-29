@@ -1,0 +1,19 @@
+{
+    "kontakt": [
+        "Data urodzenia: 15.09.2001",
+        "Telefon: 987 654 321",
+        "E-mail: natalia@example.com",
+        "Miejscowość: Kraków"
+    ],
+    "umiejetnosci": [
+        "Podstawowa znajomość HTML i CSS",
+        "Obsługa programów Word i Excel",
+        "Dobra organizacja pracy",
+        "Łatwość nawiązywania kontaktów",
+        "Samodzielność"
+    ],
+    "jezyki": [
+        "Język angielski - B1",
+        "Język hiszpański - A1"
+    ]
+}

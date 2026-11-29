@@ -1,0 +1,98 @@
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 10px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+header {
+    background-color: #34556e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+main {
+    display: flex;
+    background-color: white;
+}
+.lewa {
+    flex: 1;
+    min-width: 0;
+    background-color: #d5e2ed;
+    padding: 20px;
+}
+.prawa {
+    flex: 2;
+    min-width: 0;
+    padding: 20px;
+}
+section {
+    margin-bottom: 25px;
+}
+h2 {
+    color: #34556e;
+    font-size: 21px;
+    border-bottom: 1px solid #9aaab7;
+    padding-bottom: 5px;
+}
+ul {
+    padding-left: 20px;
+}
+li {
+    margin-bottom: 5px;
+}
+footer {
+    background-color: #34556e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+@media (max-width: 700px) {
+    main {
+        flex-direction: column;
+    }
+    body {
+        margin: 0;
+    }
+    h1 {
+        font-size: 26px;
+    }
+    h2 {
+        font-size: 19px;
+    }
+}
+button {
+    background-color: #ffffff;
+    color: #34556e;
+    border: 1px solid #34556e;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    max-width: 100%;
+}
+body.ciemny {
+    background-color: #222222;
+    color: #eeeeee;
+}
+.ciemny header,
+.ciemny footer {
+    background-color: #161616;
+}
+.ciemny main {
+    background-color: #333333;
+}
+.ciemny .lewa {
+    background-color: #444444;
+}
+.ciemny h2 {
+    color: #b9d9f2;
+}
+#komunikat {
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
